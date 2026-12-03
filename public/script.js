@@ -47,6 +47,7 @@ async function search() {
       noFound.style.display = 'block';
       return;
     }
+
     DContent.style.display = 'block';
     noFound.style.display = 'none';
     const data = await response.json();
@@ -74,9 +75,8 @@ async function search() {
     const uniqueSynonyms = [...new Set(sv)].filter(Boolean);
     const uniqueAntonyms = [...new Set(antonyms)].filter(Boolean);
 
-    synonymElement.textContent = uniqueSynonyms.join(", ") + "\n";
-    antonymElement.textContent = uniqueAntonyms.join(", ") + "\n";
-    console.log(antonyms, sv)
+    synonymElement.textContent = uniqueSynonyms.length > 0 ? uniqueSynonyms.join(", ") : "Synonyms unavailable";
+    antonymElement.textContent = uniqueAntonyms.length > 0 ? uniqueAntonyms.join(", ") : "Antonyms unavailable";
   } catch (error) {
     console.log(error);
   }
