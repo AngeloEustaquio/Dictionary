@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="public/style.css">
+    </link>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <script src="https://kit.fontawesome.com/744bcb5591.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <p class="title">MELICANO</p>
+        <aside>
+            <ul>
+                <li class="side" id="side1" onclick="chose(1)">Dictionary</li>
+            </ul>
+        </aside>
+        <p class="config"><i class="fa-solid fa-gear"></i></p>
+    </header>
+    
+    <main>
+        <div class="dictionary p" id="p1">
+            <div class="searchBar">
+                <input type="text" placeholder="search" class="search">
+                <button onclick="search()">Search</button>
+            </div>
+            <div class="noFound">
+                Word Not Found
+            </div>
+            <div class="dictionaryContent">
+                <p class="word">Hello</p>
+                <p class="pronounciation">/hĕ-lō′, hə-/</p>
+                <p class="partOfSpeech">Interjection</p>
+                <p class="definition">Used to greet someone, answer the telephone, or express surprise.</p>
+                <div class="synonymLayout">
+                    <p class="synonyms">Synonym</p>
+                    <p class="synonym">greetings, hi, howdy, welcome</p>
+                </div>
+                <div class="antonymLayout">
+                    <p class="antonyms">Antonym</p>
+                    <p class="antonym">farewell, goodbye, bye</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <script src="public/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root {
+    --MainFont: "lora", sans-serif;
+    --SecondFont: sans-serif;
+    --MainColor:#F5F4ED;
+    --SecondColor:#FBFAF6; 
+}
+body {
+    width:100%;
+    height: 100vh;
+    display:flex;
+    flex-direction: row;
+}
+header {
+    font-family:var(--MainFont);
+    background-color: var(--MainColor);
+    height:100%;
+    width:15%;
+    display:flex;
+    flex-direction: column;
+}
+header .title {
+    text-align:center;
+    margin:2rem 0;
+    font-size: clamp(1.4rem, 2vw, 2rem);
+}
+header aside {
+    margin:4rem 0;
+    font-family: var(--SecondFont);
+    font-size:clamp(1.1rem, 1.1vw, 1.5rem);
+}
+aside li {
+    display:flex;
+    align-items: center;
+    list-style-type: none;
+    padding:0px 2rem;
+    width:100%;
+    height:3rem;
+    cursor: pointer;
+}
+header .config {
+    width:100%;
+    margin-top: auto;
+    margin-bottom: 1rem;
+    font-family: var(--SecondFont);
+    font-size: clamp(1rem, 1vw, 1.2rem);
+    cursor: pointer;
+}
+.config .fa-gear {
+    margin:0 10px;
+}
+main {
+    background-color: var(--SecondColor);
+    height:100%;
+    width:85%;
+}
+main .dictionary {
+    display:flex;
+    flex-direction: column;
+}
+.dictionary .searchBar{     
+    min-height: 3rem;
+    background-color:var(--MainColor);
+    border: 1px #dfdfdf solid;
+    border-radius: 1rem;
+    display:flex;
+    flex-direction: row;
+    max-width: 85%;
+    flex:1;
+    margin: 3rem auto;    
+}
+.dictionary input {
+    width:90%;
+    background-color: transparent;
+    outline:none;
+    border:none;
+    padding:10px;
+    font-size:1rem;
+}
+.dictionary input::placeholder {
+    font-size:1rem;
+}
+.dictionary button {
+    width:10%;
+    border-radius: 0rem 1rem 1rem 0rem;
+    background-color: #dfdfdf;
+    outline:none;
+    border:none;
+    cursor:pointer;
+}
+main .noFound {
+    font-family: var(--SecondFont);
+    text-align: center;
+    font-size: clamp(2rem, 2.1vw, 3rem);
+    display:none;
+}
+.dictionaryContent {
+    display:flex;
+    flex-direction: column;
+}
+.dictionary .dictionaryContent {
+    padding:2rem 4rem;
+}
+.dictionaryContent .word {
+    font-size:clamp(3rem, 4vw, 4rem);
+    font-family:var(--MainFont);
+}
+.dictionaryContent .pronounciation {
+    padding:0.2rem 0px;
+    font-size:clamp(1.1rem, 1.1vw, 1.6rem);
+}
+.dictionaryContent .partOfSpeech {
+    padding: 10px 0px 0px 0px;
+    font-family: var(--SecondFont);
+    font-style: italic;
+    font-size:clamp(0.85rem, 0.85vw, 1.15rem);
+    font-weight: bold;
+}
+.dictionaryContent .definition {
+    padding: 6px 0px 0px 0px;
+    font-family: var(--SecondFont);
+    font-size:clamp(0.9rem, 0.9vw, 1.05rem);
+    font-style: italic;
+}
+.synonymLayout {
+    display:flex;
+    flex-direction: column;
+}
+.synonyms {
+    padding: 20px 0px 5px 0px;
+    font-family: var(--SecondFont);
+    font-style: italic;
+    font-size:clamp(0.85rem, 0.85vw, 1.15rem);
+    font-weight: bold;    
+}
+.synonym {
+    font-family: var(--SecondFont);
+    font: weight 500;
+    font-size:clamp(0.9rem, 0.9vw, 1.05rem);
+    font-style: italic;
+}
+.antonymLayout {
+    display:flex;
+    flex-direction: column;
+}
+.antonyms {
+    padding: 20px 0px 5px 0px;
+    font-family: var(--SecondFont);
+    font-style: italic;
+    font-size:clamp(0.85rem, 0.85vw, 1.15rem);
+    font-weight: bold;    
+}
+.antonym {
+    font-family: var(--SecondFont);
+    font: weight 500;
+    font-size:clamp(0.9rem, 0.9vw, 1.05rem);
+    font-style: italic;
+}
